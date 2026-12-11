@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://djk1000-hub.github.io/pet-food-calculator/sitemap.xml
